@@ -1,0 +1,82 @@
+
+UI_TEXT = {
+    "English": {
+        "sidebar": "Language",
+        "title": "RecoverEase",
+        "subtitle": "Your trusted guide to recovering a hacked Instagram account.",
+        "welcome": "Welcome!",
+        "description": "Has someone hacked your Instagram account? Don't worry. RecoverEase will guide you through the official recovery process step by step.",
+        "note": "You don't need technical knowledge to use RecoverEase.",
+        "warning": "Never share your Instagram password, OTP, or recovery codes with anyone.",
+        "start": "Start Recovery",
+        "recovery_title": "Your Recovery Guide",
+        "steps_title": "Follow These Steps",
+        "email_no": "You cannot access your registered email. Try recovering your email account first or use Instagram's official recovery options.",
+        "email_unsure": "If you are unsure, check your email inbox for security notifications from Instagram.",
+        "official_link": "Open Instagram Recovery",
+        "disclaimer": "RecoverEase provides guidance only. Instagram makes all account recovery decisions.",
+        "restart": "Start Again",
+        "footer": "RecoverEase | Instagram Account Recovery Assistance",
+    },
+
+    "Malayalam": {
+        "sidebar": "ഭാഷ തിരഞ്ഞെടുക്കുക",
+        "title": "RecoverEase",
+        "subtitle": "ഹാക്ക് ചെയ്യപ്പെട്ട ഇൻസ്റ്റാഗ്രാം അക്കൗണ്ട് വീണ്ടെടുക്കാനുള്ള നിങ്ങളുടെ വിശ്വസ്ത സഹായി.",
+        "welcome": "സ്വാഗതം!",
+        "description": "ആരെങ്കിലും നിങ്ങളുടെ ഇൻസ്റ്റാഗ്രാം അക്കൗണ്ട് ഹാക്ക് ചെയ്തോ? വിഷമിക്കേണ്ട. ഔദ്യോഗിക അക്കൗണ്ട് വീണ്ടെടുക്കൽ നടപടികൾ RecoverEase നിങ്ങളെ ഘട്ടം ഘട്ടമായി സഹായിക്കും.",
+        "note": "RecoverEase ഉപയോഗിക്കാൻ സാങ്കേതിക പരിജ്ഞാനം ആവശ്യമില്ല.",
+        "warning": "നിങ്ങളുടെ ഇൻസ്റ്റാഗ്രാം പാസ്‌വേഡ്, OTP, അല്ലെങ്കിൽ റിക്കവറി കോഡുകൾ ആരുമായും പങ്കിടരുത്.",
+        "start": "വീണ്ടെടുക്കൽ ആരംഭിക്കുക",
+        "recovery_title": "നിങ്ങളുടെ വീണ്ടെടുക്കൽ മാർഗ്ഗനിർദ്ദേശം",
+        "steps_title": "ഈ ഘട്ടങ്ങൾ പിന്തുടരുക",
+        "email_no": "നിങ്ങളുടെ രജിസ്റ്റർ ചെയ്ത ഇമെയിൽ ലഭ്യമല്ലെങ്കിൽ, ആദ്യം ഇമെയിൽ അക്കൗണ്ട് വീണ്ടെടുക്കാൻ ശ്രമിക്കുക. അല്ലെങ്കിൽ ഇൻസ്റ്റാഗ്രാമിന്റെ ഔദ്യോഗിക വീണ്ടെടുക്കൽ മാർഗങ്ങൾ ഉപയോഗിക്കുക.",
+        "email_unsure": "ഉറപ്പില്ലെങ്കിൽ, ഇൻസ്റ്റാഗ്രാമിൽ നിന്നുള്ള സുരക്ഷാ അറിയിപ്പുകൾക്കായി നിങ്ങളുടെ ഇമെയിൽ പരിശോധിക്കുക.",
+        "official_link": "ഇൻസ്റ്റാഗ്രാം റിക്കവറി തുറക്കുക",
+        "disclaimer": "RecoverEase മാർഗ്ഗനിർദ്ദേശം മാത്രമാണ് നൽകുന്നത്. അക്കൗണ്ട് വീണ്ടെടുക്കൽ തീരുമാനങ്ങൾ ഇൻസ്റ്റാഗ്രാമിന്റേതാണ്.",
+        "restart": "വീണ്ടും ആരംഭിക്കുക",
+        "footer": "RecoverEase | ഇൻസ്റ്റാഗ്രാം അക്കൗണ്ട് വീണ്ടെടുക്കൽ സഹായം",
+    },
+
+    "Hindi": {
+        "sidebar": "भाषा चुनें",
+        "title": "RecoverEase",
+        "subtitle": "हैक किए गए Instagram अकाउंट को वापस पाने में आपका भरोसेमंद मार्गदर्शक।",
+        "welcome": "स्वागत है!",
+        "description": "क्या किसी ने आपका Instagram अकाउंट हैक कर लिया है? चिंता न करें। RecoverEase आपको आधिकारिक रिकवरी प्रक्रिया में चरण-दर-चरण मार्गदर्शन करेगा।",
+        "note": "RecoverEase का उपयोग करने के लिए तकनीकी ज्ञान की आवश्यकता नहीं है।",
+        "warning": "अपना Instagram पासवर्ड, OTP या रिकवरी कोड किसी के साथ साझा न करें।",
+        "start": "रिकवरी शुरू करें",
+        "recovery_title": "आपकी रिकवरी गाइड",
+        "steps_title": "इन चरणों का पालन करें",
+        "email_no": "यदि आप अपने रजिस्टर्ड ईमेल तक नहीं पहुंच सकते हैं, तो पहले अपना ईमेल अकाउंट रिकवर करने का प्रयास करें या Instagram के आधिकारिक रिकवरी विकल्पों का उपयोग करें।",
+        "email_unsure": "यदि आप निश्चित नहीं हैं, तो Instagram से सुरक्षा सूचनाओं के लिए अपना ईमेल इनबॉक्स जांचें।",
+        "official_link": "Instagram रिकवरी खोलें",
+        "disclaimer": "RecoverEase केवल मार्गदर्शन प्रदान करता है। अकाउंट रिकवरी का निर्णय Instagram करता है।",
+        "restart": "फिर से शुरू करें",
+        "footer": "RecoverEase | Instagram अकाउंट रिकवरी सहायता",
+    },
+
+    "Tamil": {
+        "sidebar": "மொழியைத் தேர்ந்தெடுக்கவும்",
+        "title": "RecoverEase",
+        "subtitle": "ஹேக் செய்யப்பட்ட Instagram கணக்கை மீட்க உதவும் உங்கள் நம்பகமான வழிகாட்டி.",
+        "welcome": "வரவேற்கிறோம்!",
+        "description": "யாராவது உங்கள் Instagram கணக்கை ஹேக் செய்துவிட்டார்களா? கவலைப்பட வேண்டாம். அதிகாரப்பூர்வ கணக்கு மீட்பு செயல்முறையை RecoverEase படிப்படியாக வழிகாட்டும்.",
+        "note": "RecoverEase பயன்படுத்த தொழில்நுட்ப அறிவு தேவையில்லை.",
+        "warning": "உங்கள் Instagram கடவுச்சொல், OTP அல்லது மீட்பு குறியீடுகளை யாரிடமும் பகிர வேண்டாம்.",
+        "start": "மீட்பைத் தொடங்கவும்",
+        "recovery_title": "உங்கள் மீட்பு வழிகாட்டி",
+        "steps_title": "இந்த படிகளைப் பின்பற்றவும்",
+        "email_no": "உங்கள் பதிவு செய்யப்பட்ட மின்னஞ்சலை அணுக முடியாவிட்டால், முதலில் மின்னஞ்சல் கணக்கை மீட்டெடுக்க முயற்சிக்கவும் அல்லது Instagram அதிகாரப்பூர்வ மீட்பு விருப்பங்களைப் பயன்படுத்தவும்.",
+        "email_unsure": "உறுதியாகத் தெரியாவிட்டால், Instagram அனுப்பிய பாதுகாப்பு அறிவிப்புகளுக்காக உங்கள் மின்னஞ்சலைச் சரிபார்க்கவும்.",
+        "official_link": "Instagram மீட்பைத் திறக்கவும்",
+        "disclaimer": "RecoverEase வழிகாட்டுதலை மட்டுமே வழங்குகிறது. கணக்கு மீட்பு முடிவுகளை Instagram எடுக்கிறது.",
+        "restart": "மீண்டும் தொடங்கவும்",
+        "footer": "RecoverEase | Instagram கணக்கு மீட்பு உதவி",
+    }
+}
+
+
+def get_ui_text(language):
+    return UI_TEXT.get(language, UI_TEXT["English"])
